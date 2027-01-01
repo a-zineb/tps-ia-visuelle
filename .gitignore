@@ -1,0 +1,9 @@
+﻿.venv/
+**/data/
+*.pt
+*.npz
+*.pth
+*_log.txt
+**/progress*.txt
+.ipynb_checkpoints/
+__pycache__/

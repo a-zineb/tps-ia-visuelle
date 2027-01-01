@@ -1,0 +1,8 @@
+Méthode,Étapes,η,Temps (s),Accélération,Qualité observée
+DDPM,100,–,21.92,1.0x,"référence (FD 34.0, conf. 0.77)"
+DDIM,100,0,21.59,1.0x,"nettement dégradée (FD 95.1, conf. 0.68)"
+DDIM,50,0,10.85,2.0x,"nettement dégradée (FD 101.8, conf. 0.67)"
+DDIM,50,1,10.67,2.1x,"légèrement dégradée (FD 47.6, conf. 0.76)"
+DDIM,20,0,4.21,5.2x,"nettement dégradée (FD 122.5, conf. 0.65)"
+DDIM,10,0,2.15,10.2x,"nettement dégradée (FD 165.1, conf. 0.63)"
+DDIM,10,1,1.96,11.2x,"nettement dégradée (FD 109.5, conf. 0.68)"

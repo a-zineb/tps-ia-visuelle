@@ -1,0 +1,9 @@
+,GAN 3D,DDIM 10,DDIM 50,Référence (réel train)
+Paramètres utilisés à la génération,"1,714,721 (G) ; 2,380,546 avec D","3,271,233","3,271,233",–
+Mémoire maximale à l'entraînement (RSS ; + au-dessus de la base),1.06 Go (+0.18),1.05 Go (+0.20),1.05 Go (+0.20),–
+Durée d'entraînement,30.0 min (2505 it.),30.0 min (498 it.),30.0 min (même modèle),–
+Temps par forme générée,0.0023 s,1.277 s,6.567 s,–
+Évaluations du réseau par forme,1,10,50,–
+"MMD (x1e-3, ↓)",7.73,39.79,33.45,5.86
+"COV (%, ↑)",48,5,9,55
+"1-NNA (%, idéal 50)",74,100,100,47
