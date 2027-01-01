@@ -7,3 +7,4 @@
 **/progress*.txt
 .ipynb_checkpoints/
 __pycache__/
+*.ps1
